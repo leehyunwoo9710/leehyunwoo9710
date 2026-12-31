@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Hello, I'm Hyunwoo Lee. CS student, learning Java, C++, Python, Linux and web development">
+  <img src="./assets/header.svg" width="100%" alt="👋 Hello, I'm Hyunwoo Lee! 📚 Computer Science Student 🌱 Learning C++, Java, and Web Development">
 </p>
 
 ### 💼 About Me

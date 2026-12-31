@@ -5,7 +5,7 @@
 ### 💼 About Me
 - 🎓 Senior in Computer Engineering at Yeungnam University
 - 🪖 Honorably discharged as a Sergeant, Republic of Korea Army
-- 📜 Engineer Information Processing, SQLD
+- 📜 SQLD
 
 ### 🛠️ Skills
 <img src="./assets/skills.svg" width="390" alt="C, C++, Java, Python, HTML, Linux">

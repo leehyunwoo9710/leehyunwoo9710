@@ -3,13 +3,12 @@
 </p>
 
 ### 💼 About Me
-- 🎓 I'm currently a sophomore at university (2nd year)
-- 🛠️ I learned
+- 🎓 영남대학교 컴퓨터공학과 4학년 재학 중
+- 🪖 대한민국 육군 병장 만기전역
+- 📜 정보처리기사, SQLD
 
+### 🛠️ Skills
 <img src="./assets/skills.svg" width="390" alt="C, C++, Java, Python, HTML, Linux">
-
-### career
-- 🪖 I completed my military service as a sergeant in the Republic of Korea Army.
 
 <!--
 **leehyunwoo9710/leehyunwoo9710** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

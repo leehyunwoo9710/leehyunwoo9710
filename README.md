@@ -3,9 +3,7 @@
 </p>
 
 ### 💼 About Me
-- 🎓 영남대학교 컴퓨터공학과 4학년 재학 중
-- 🪖 대한민국 육군 병장 만기전역
-- 📜 정보처리기사, SQLD
+<img src="./assets/about.svg" width="100%" alt="Senior in Computer Engineering @ Yeungnam University. Honorably discharged Sergeant, Republic of Korea Army. Engineer Information Processing · SQLD">
 
 ### 🛠️ Skills
 <img src="./assets/skills.svg" width="390" alt="C, C++, Java, Python, HTML, Linux">

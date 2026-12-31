@@ -6,7 +6,7 @@
 - 🎓 I'm currently a sophomore at university (2nd year)
 - 🛠️ I learned
 
-<img src="./assets/skills.svg" width="390" alt="C++, Python, HTML">
+<img src="./assets/skills.svg" width="390" alt="C, C++, Java, Python, HTML, Linux">
 
 ### career
 - 🪖 I completed my military service as a sergeant in the Republic of Korea Army.
